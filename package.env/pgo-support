@@ -5,3 +5,4 @@ app-shells/bash Gnu
 sys-devel/binutils Gnu
 app-arch/xz-utils Gnu
 sys-devel/gcc Gnu
+media-libs/svt-av1 Gnu

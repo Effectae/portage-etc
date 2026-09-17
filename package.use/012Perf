@@ -6,3 +6,4 @@ sys-devel/gcc lto pgo
 app-shells/bash pgo
 dev-lang/python pgo
 app-arch/xz-utils pgo
+x11-libs/libvdpau dri

@@ -1,4 +1,4 @@
-*/* wayland acl xattr caps udev unicode iconv readline vulkan fontconfig lcms dbus
+*/* wayland acl xattr caps udev unicode iconv readline vulkan fontconfig lcms threads dbus
 
 net-misc/iputils -caps
 sys-apps/iproute2 -caps
