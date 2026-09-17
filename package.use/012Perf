@@ -1,0 +1,8 @@
+sys-apps/portage native-extensions
+dev-libs/libpcre2 jit
+llvm-runtimes/openmp
+sys-devel/binutils gprofng pgo
+sys-devel/gcc lto pgo
+app-shells/bash pgo
+dev-lang/python pgo
+app-arch/xz-utils pgo

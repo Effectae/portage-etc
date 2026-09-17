@@ -1,0 +1,8 @@
+app-shells/fish
+app-misc/tmux
+app-editors/neovim
+app-misc/fastfetch
+sys-apps/arch-chroot
+app-admin/doas
+media-fonts/terminus-font
+sys-auth/pam_xdg

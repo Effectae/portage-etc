@@ -1,0 +1,53 @@
+dev-cpp/eigen openmp
+app-arch/libarchive acl bzip2 e2fsprogs iconv lz4 lzma lzo zstd xattr
+app-eselect/eselect-repository git
+sys-apps/portage xattr
+dev-lang/python ssl
+sys-devel/gcc openmp zstd fortran sanitize jit graphite
+app-crypt/gnupg alternatives bzip2 tools
+sys-apps/systemd-utils udev tmpfiles sysctl kmod acl
+llvm-core/clang extra static-analyzer
+llvm-core/llvm exegesis libffi binutils-plugin
+net-misc/curl gnutls ftp telenet zstd websockets http2 http3 hsts ssl idn tftp curl_ssl_gnutls alt-svc httpsrr quic adns
+net-libs/ngtcp2 gnutls ssl
+dev-libs/nettle gmp
+llvm-core/* multilib-symlinks
+sys-libs/glibc gd caps nscd
+llvm-core/lldb ncurses lzma
+llvm-runtimes/openmp ompt
+llvm-core/clang-common default-compiler-rt default-libcxx default-lld llvm-libunwind
+llvm-runtimes/offload clang ompt
+llvm-runtimes/libclc spirv
+llvm-runtimes/clang-runtime compiler-rt default-compiler-rt default-libcxx libcxx default-lld llvm-libunwind sanitize offload openmp polly
+llvm-runtimes/clang-stdlib-config default-libcxx
+llvm-runtimes/clang-unwindlib-config llvm-libunwind default-compiler-rt
+llvm-runtimes/compiler-rt atomic-builtins
+llvm-runtimes/compiler-rt-sanitizers asan cfi ctx-profile dfsan gwp-asan hwasan libfuzzer lsan profile msan nsan orc orofile rtsan safestack scudo tsan ubsan xray memprof
+llvm-core/clang-linker-config default-lld
+llvm-runtimes/clang-rtlib-config default-compiler-rt
+llvm-runtimes/* static-libs
+sys-apps/hwloc cairo cpuid pci cairo udev
+net-libs/gnutls idn kcs11 sslv2 sslv3 zstd
+media-libs/freetype harfbuzz png
+x11-libs/cairo glib
+media-libs/harfbuzz glib truetype
+dev-libs/libpcre2 unicode
+dev-libs/libpcre2 pcre16 pcre32 readline
+dev-vcs/git curl webdav iconv
+sys-apps/coreutils acl caps gmp xattr hostname openssl
+sys-apps/gawk mpfr
+sys-apps/kmod pkcs7 lzma
+sys-apps/shadow acl pam skey
+net-misc/connman iwd nftables ethernet wifi
+net-wireless/iwd client wired
+sys-apps/util-linux logger magic pam suid udev hardlink cramfs caps 
+sys-fs/btrfs-progs man udev zstd
+sys-libs/ncurses cxx gpm profile
+sys-libs/zlib-ng compat
+media-fonts/terminus-font psf
+sys-apps/man-db manpager
+app-admin/doas pam persist
+
+=gui-libs/wlroots-0.20.2 libinput session drm
+x11-libs/libxkbcommon wayland tools
+net-misc/openssh ldns ssl

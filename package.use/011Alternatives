@@ -1,0 +1,11 @@
+app-alternatives/awk gawk
+app-alternatives/bzip2 lbzip2
+app-alternatives/gzip pigz
+app-alternatives/sh bash
+app-alternatives/tar libarchive
+app-alternatives/ninja reference
+app-alternatives/yacc byacc
+app-alternatives/lex reflex
+app-alternatives/bc gh
+app-alternatives/gpg reference
+app-alternatives/cpio libarchive

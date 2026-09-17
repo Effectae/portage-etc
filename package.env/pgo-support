@@ -1,0 +1,7 @@
+# Non-upstream build-pgo option
+# Gentoo default using gcc
+
+app-shells/bash Gnu
+sys-devel/binutils Gnu
+app-arch/xz-utils Gnu
+sys-devel/gcc Gnu

@@ -1,0 +1,3 @@
+sys-kernel/linux-firmware dist-kernel deduplicate initramfs redistributable
+sys-kernel/installkernel grub dracut
+sys-kernel/gentoo-kernel strip
