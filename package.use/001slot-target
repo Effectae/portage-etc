@@ -2,3 +2,4 @@
 */* PYTHON_SINGLE_TARGET: python3_14
 */* LUA_SINGLE_TARGET: luajit
 */* LUA_TARGETS: luajit
+*/* LLVM_SLOT: 22

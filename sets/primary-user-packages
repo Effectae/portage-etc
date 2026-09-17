@@ -6,3 +6,13 @@ sys-apps/arch-chroot
 app-admin/doas
 media-fonts/terminus-font
 sys-auth/pam_xdg
+
+=gui-libs/wlroots-0.20.2
+
+media-fonts/nerd-fonts
+gui-apps/foot
+
+media-fonts/noto
+media-fonts/noto-cjk
+media-fonts/noto-emoji
+media-video/pipewire
