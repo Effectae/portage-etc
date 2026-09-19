@@ -16,3 +16,11 @@ media-fonts/noto
 media-fonts/noto-cjk
 media-fonts/noto-emoji
 media-video/pipewire
+www-client/firefox
+
+sys-apps/xdg-desktop-portal
+gui-libs/xdg-desktop-portal-wlr
+sys-power/tlp
+sys-process/nvtop
+media-video/mpv
+gui-apps/wl-clipboard

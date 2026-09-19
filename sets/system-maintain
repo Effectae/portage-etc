@@ -1,3 +1,5 @@
 virtual/man
 net-misc/connman
 sys-fs/btrfs-progs
+sys-apps/smartmontools
+app-admin/eclean-kernel

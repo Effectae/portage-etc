@@ -1,14 +1,14 @@
 dev-cpp/eigen openmp
 app-arch/libarchive bzip2 e2fsprogs lz4 lzma lzo zstd
 app-eselect/eselect-repository git
-dev-lang/python ssl
+dev-lang/python sqlite ncurses ssl
 sys-devel/gcc openmp zstd fortran sanitize jit graphite
 app-crypt/gnupg alternatives bzip2 tools
 sys-apps/systemd-utils tmpfiles sysctl kmod
 llvm-core/clang extra static-analyzer
 llvm-core/llvm exegesis libffi binutils-plugin
 net-misc/curl gnutls ftp telenet zstd websockets http2 http3 hsts ssl idn tftp curl_ssl_gnutls alt-svc httpsrr quic adns
-net-libs/ngtcp2 gnutls ssl
+net-libs/ngtcp2 ssl gnutls
 dev-libs/nettle gmp
 llvm-core/* multilib-symlinks
 sys-libs/glibc gd nscd
@@ -29,7 +29,7 @@ sys-apps/hwloc cairo cpuid pci cairo
 net-libs/gnutls idn kcs11 sslv2 sslv3 zstd
 media-libs/freetype harfbuzz png
 x11-libs/cairo glib
-media-libs/harfbuzz introspection glib truetype icu cairo
+media-libs/harfbuzz introspection glib truetype cairo
 dev-libs/libpcre2 pcre16 pcre32
 dev-vcs/git curl webdav 
 sys-apps/coreutils gmp hostname openssl
@@ -72,11 +72,11 @@ virtual/openssh ssl
 app-misc/tmux sixel
 
 app-portage/portage-utils openmp
-media-video/pipewire bluetooth extra ffmpeg fftw gesttings jack-client lv2 man pipewire-alsa pulseaudio sound-server v4l
+media-video/pipewire doc libcamera bluetooth extra ffmpeg fftw gesttings jack-client lv2 man pipewire-alsa pulseaudio sound-server v4l
 media-video/wireplumber LUA_SINGLE_TARGET: lua5-4
 
 
-media-video/ffmpeg alsa bzip2 cairo codec2 dav1d drm fdk jack jpeg2k jpegxl lv2 lzma libglacebo openal openssl opus pulseaudio rav1e sndio svg svt-av1 truetype v4l vaapi vdpau webp x264 x265 zlib zimg gpl
+media-video/ffmpeg libcaca alsa bzip2 cairo codec2 dav1d drm fdk jack jpeg2k jpegxl lv2 lzma libglacebo openal openssl opus pulseaudio rav1e sndio svg svt-av1 truetype v4l vaapi webp x264 x265 zlib zimg gpl
 media-video/rav1e capi
 
 media-libs/libv4l bpf dvd jpeg tracer utils
@@ -102,3 +102,25 @@ media-libs/flac cxx ogg
 media-libs/opus custom-modes
 media-libs/libavif extras gdk-pixbuf dav1d 
 net-libs/libproxy introspection
+
+>=www-client/firefox-155.0.0 wasm-sandbox pgo openh264 sndio clang pulseaudio libproxy jack jumbo-build system-av1 system-harfbuzz system-icu system-jpeg system-libevent system-libvpx system-pipewire system-png system-webp hwaccel gmp-autoupdate jpegxl
+
+media-libs/libvpx postproc highbitdepth
+media-libs/libpng apng
+media-video/libva-utils putsurface vainfo examples
+media-libs/openh264 utils plugin
+net-libs/nodejs ssl system-ssl system-icu npm 
+
+dev-libs/simdjson all-impls tools
+media-libs/libheif dav1d de265 ffmeg gdk-pixbuf jpeg jpeg2k openh264 svt-av1 tools x264 x265 webp rav1e gui ffmpeg
+media-libs/libsdl2 alsa video gles2 pipewire sndio sound kms
+
+app-shells/fish doc
+sys-fs/fuse suid io-uring
+media-libs/libcamera drm tiff tools jpeg v4l
+media-gfx/graphviz aalib cairo svg webp
+media-libs/libcaca ncurses truetype
+sys-power/tlp ppd
+
+media-video/mpv alsa cdda cli drm jack jpeg libcaca libmpv lua openal pipewire sdl sixel sndio vaapi uchardet tools archive
+media-libs/libplacebo shaderc
