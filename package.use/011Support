@@ -1,5 +1,5 @@
 dev-cpp/eigen openmp
-app-arch/libarchive bzip2 e2fsprogs lz4 lzma lzo zstd
+app-arch/libarchive bzip2 lz4 lzma lzo zstd
 app-eselect/eselect-repository git
 dev-lang/python sqlite ncurses ssl
 sys-devel/gcc openmp zstd fortran sanitize jit graphite
@@ -7,7 +7,7 @@ app-crypt/gnupg alternatives bzip2 tools
 sys-apps/systemd-utils tmpfiles sysctl kmod
 llvm-core/clang extra static-analyzer
 llvm-core/llvm exegesis libffi binutils-plugin
-net-misc/curl gnutls ftp telenet zstd websockets http2 http3 hsts ssl idn tftp curl_ssl_gnutls alt-svc httpsrr quic adns
+net-misc/curl gnutls ftp telnet zstd websockets http2 http3 hsts ssl idn tftp curl_ssl_gnutls alt-svc httpsrr quic adns
 net-libs/ngtcp2 ssl gnutls
 dev-libs/nettle gmp
 llvm-core/* multilib-symlinks
@@ -25,11 +25,10 @@ llvm-runtimes/compiler-rt-sanitizers asan cfi ctx-profile dfsan gwp-asan hwasan 
 llvm-core/clang-linker-config default-lld
 llvm-runtimes/clang-rtlib-config default-compiler-rt
 llvm-runtimes/* static-libs
-sys-apps/hwloc cairo cpuid pci cairo 
 net-libs/gnutls idn kcs11 sslv2 sslv3 zstd
-media-libs/freetype harfbuzz png
+media-libs/freetype svg utils harfbuzz png
 x11-libs/cairo glib
-media-libs/harfbuzz introspection glib truetype cairo
+media-libs/harfbuzz glib truetype cairo
 dev-libs/libpcre2 pcre16 pcre32
 dev-vcs/git curl webdav 
 sys-apps/coreutils gmp hostname openssl
@@ -46,6 +45,7 @@ media-fonts/terminus-font psf
 sys-apps/man-db manpager
 app-admin/doas pam persist
 
+<gui-libs/wlroots-0.20.2 -*
 =gui-libs/wlroots-0.20.2 vulkan liftoff libinput session drm 
 x11-libs/libxkbcommon tools
 net-misc/openssh ldns ssl pam
@@ -64,7 +64,7 @@ media-fonts/noto-emoji icons
 media-libs/fcft harfbuzz libutf8proc
 sys-process/procps ncurses modern-top
 sys-apps/pciutils kmod dns
-dev-libs/glib introspection utils
+dev-libs/glib utils
 virtual/openssh ssl
 
 >=dev-lang/rust-bin-1.97.1 clippy doc rust-analyzer rust-src rustfmt
@@ -72,7 +72,7 @@ virtual/openssh ssl
 app-misc/tmux sixel
 
 app-portage/portage-utils openmp
-media-video/pipewire doc libcamera bluetooth extra ffmpeg fftw gesttings jack-client lv2 man pipewire-alsa pulseaudio sound-server v4l
+media-video/pipewire doc libcamera bluetooth extra ffmpeg fftw gsettings jack-client lv2 man pipewire-alsa pulseaudio sound-server v4l
 media-video/wireplumber LUA_SINGLE_TARGET: lua5-4
 
 
@@ -80,28 +80,28 @@ media-video/ffmpeg libcaca alsa bzip2 cairo codec2 dav1d drm fdk jack jpeg2k jpe
 media-video/rav1e capi
 
 media-libs/libv4l bpf dvd jpeg tracer utils
-x11-libs/gdk-poxbuf gif introspection jpeg
-x11-libs/pango introspection libthai 
+x11-libs/gdk-pixbuf gif jpeg tiff
+x11-libs/pango libthai 
 media-libs/libpulse asyncns glib
 
-media-sound/jack2 alsa-tools metadata opus
+media-sound/jack2 alsa opus
 media-libs/dav1d 8bit 10bit xxhash
 media-libs/x265 10bit 12bit numa vmaf
-media-libs/x264 threads interlcaed
+media-libs/x264 threads interlaced
 media-libs/lame frontend sndfile
-media-sound/mpg alsa int-qulity ipv6 pulseauido oss nas jack
+media-sound/mpg123-base alsa int-quality ipv6 pulseauido oss nas jack
 sys-apps/net-tools ipv6
 media-libs/libwebp gif jpeg png swap-16bit-csp tiff
 media-libs/jbig2dec png
 media-libs/svt-av1 pgo tools
 media-libs/gd avif heif jpeg png tiff webp zlib truetype
-media-libs/openal alsa jack oss pipewire sndio
+media-libs/openal pipewire alsa # alsa jack oss pipewire sndio
 media-libs/tiff cxx jbig jpeg lerc webp zstd zlib lzma
-sci-libs/fftw fotran mpi openmp threads
+sci-libs/fftw fotran openmp threads
 media-libs/flac cxx ogg
 media-libs/opus custom-modes
-media-libs/libavif extras gdk-pixbuf dav1d 
-net-libs/libproxy introspection
+media-libs/libavif aom extras gdk-pixbuf dav1d  rav1e svt-av1
+media-sound/sndio alsa
 
 >=www-client/firefox-155.0.0 wasm-sandbox pgo openh264 sndio clang pulseaudio libproxy jack jumbo-build system-av1 system-harfbuzz system-icu system-jpeg system-libevent system-libvpx system-pipewire system-png system-webp hwaccel gmp-autoupdate jpegxl
 
@@ -112,15 +112,28 @@ media-libs/openh264 utils plugin
 net-libs/nodejs ssl system-ssl system-icu npm 
 
 dev-libs/simdjson all-impls tools
-media-libs/libheif dav1d de265 ffmeg gdk-pixbuf jpeg jpeg2k openh264 svt-av1 tools x264 x265 webp rav1e gui ffmpeg
+media-libs/libheif aom dav1d de265 ffmeg gdk-pixbuf jpeg jpeg2k openh264 svt-av1 tools x264 x265 webp rav1e gui ffmpeg
 media-libs/libsdl2 alsa video gles2 pipewire sndio sound kms
 
 app-shells/fish doc
 sys-fs/fuse suid io-uring
-media-libs/libcamera drm tiff tools jpeg v4l
+media-libs/libcamera drm tiff jpeg v4l
 media-gfx/graphviz aalib cairo svg webp
 media-libs/libcaca ncurses truetype
 sys-power/tlp ppd
 
 media-video/mpv alsa cdda cli drm jack jpeg libcaca libmpv lua openal pipewire sdl sixel sndio vaapi uchardet tools archive
 media-libs/libplacebo shaderc
+dev-util/bpftool clang llvm
+
+app-i18n/fcitx emoji server keyboard server
+app-i18n/fcitx-configtool config-qt
+app-i18n/fcitx-gtk gtk4 gtk3
+app-i18n/fcitx-chinese-addons opencc 
+
+dev-qt/qtbase gui opengl sql sqlite io-uring libinput libproxy network widgets concurrent xml
+app-crypt/libb2 openmp
+app-text/xmlto text
+dev-qt/qttools linguist opengl qmlls widgets assistant qdbus qtplugininfo vulkan network xml
+dev-qt/qtdeclarative widgets qmlls jit network opengl svg widgets sql
+dev-qt/* qml

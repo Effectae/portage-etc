@@ -3,3 +3,4 @@
 */* LUA_SINGLE_TARGET: luajit
 */* LUA_TARGETS: luajit
 */* LLVM_SLOT: 22
+*/* LLVM_TARGETS: AMDGPU BPF X86 -*
