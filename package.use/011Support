@@ -1,7 +1,7 @@
 dev-cpp/eigen openmp
-app-arch/libarchive bzip2 lz4 lzma lzo zstd
+app-arch/libarchive bzip2 lz4 lzma lzo zstd e2fsprogs
 app-eselect/eselect-repository git
-dev-lang/python sqlite ncurses ssl
+dev-lang/python sqlite ncurses ssl ensurepip  
 sys-devel/gcc openmp zstd fortran sanitize jit graphite
 app-crypt/gnupg alternatives bzip2 tools
 sys-apps/systemd-utils tmpfiles sysctl kmod
@@ -10,10 +10,10 @@ llvm-core/llvm exegesis libffi binutils-plugin
 net-misc/curl gnutls ftp telnet zstd websockets http2 http3 hsts ssl idn tftp curl_ssl_gnutls alt-svc httpsrr quic adns
 net-libs/ngtcp2 ssl gnutls
 dev-libs/nettle gmp
-llvm-core/* multilib-symlinks
+llvm-core/* native-symlinks
 sys-libs/glibc gd nscd
 llvm-core/lldb ncurses lzma
-llvm-runtimes/openmp ompt
+llvm-runtimes/openmp ompt offload rocm hwloc
 llvm-core/clang-common default-compiler-rt default-libcxx default-lld llvm-libunwind
 llvm-runtimes/offload clang ompt
 llvm-runtimes/libclc spirv
@@ -89,7 +89,7 @@ media-libs/dav1d 8bit 10bit xxhash
 media-libs/x265 10bit 12bit numa vmaf
 media-libs/x264 threads interlaced
 media-libs/lame frontend sndfile
-media-sound/mpg123-base alsa int-quality ipv6 pulseauido oss nas jack
+media-sound/mpg123-base alsa int-quality ipv6 pulseaudio oss nas jack
 sys-apps/net-tools ipv6
 media-libs/libwebp gif jpeg png swap-16bit-csp tiff
 media-libs/jbig2dec png
@@ -120,7 +120,7 @@ sys-fs/fuse suid io-uring
 media-libs/libcamera drm tiff jpeg v4l
 media-gfx/graphviz aalib cairo svg webp
 media-libs/libcaca ncurses truetype
-sys-power/tlp ppd
+sys-power/tlp
 
 media-video/mpv alsa cdda cli drm jack jpeg libcaca libmpv lua openal pipewire sdl sixel sndio vaapi uchardet tools archive
 media-libs/libplacebo shaderc
@@ -129,7 +129,8 @@ dev-util/bpftool clang llvm
 app-i18n/fcitx emoji server keyboard server
 app-i18n/fcitx-configtool config-qt
 app-i18n/fcitx-gtk gtk4 gtk3
-app-i18n/fcitx-chinese-addons opencc 
+app-i18n/fcitx-chinese-addons opencc data cloudpinyin
+app-i18n/libime data
 
 dev-qt/qtbase gui opengl sql sqlite io-uring libinput libproxy network widgets concurrent xml
 app-crypt/libb2 openmp
@@ -137,3 +138,20 @@ app-text/xmlto text
 dev-qt/qttools linguist opengl qmlls widgets assistant qdbus qtplugininfo vulkan network xml
 dev-qt/qtdeclarative widgets qmlls jit network opengl svg widgets sql
 dev-qt/* qml
+
+dev-libs/protobuf protobuf protoc libprotoc zlib
+
+net-analyzer/nmap ndiff ncat nping ssl
+
+
+llvm-core/* libedit
+
+sys-apps/net-tools arp
+
+sys-fs/e2fsprogs tools archive fuse
+
+net-misc/chrony pps rtc nts phc cmdmon
+
+dev-lang/rust clippy llvm-libunwind lto rust-analyzer doc rust-src rustfmt system-llvm RUST_SYSROOTS: BPF wasm LLVM_TARGETS: AArch64 BPF ARM AMDGPU RISCV WebAssembly
+
+www-apps/hugo deploy extended doc

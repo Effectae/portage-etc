@@ -1,5 +1,9 @@
 virtual/man
 net-misc/connman
 sys-fs/btrfs-progs
+sys-fs/dosfstools
 sys-apps/smartmontools
 app-admin/eclean-kernel
+
+
+net-misc/chrony

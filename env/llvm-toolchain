@@ -3,3 +3,17 @@ CXX=clang++
 
 LDFLAGS="-Wl,--as-needed"
 
+AR=llvm-ar
+ADDR2LINE=llvm-addr2line
+CXXFILT=llvm-cxxfilt
+DLLTOOL=llvm-dlltool
+NM=llvm-nm
+OBJCOPY=llvm-objcopy
+OBJDUMP=llvm-objdump
+RANLIB=llvm-ranlib
+READELF=llvm-readelf
+SIZE=llvm-size
+STRINGS=llvm-strings
+STRIP=llvm-strip
+WINDRES=llvm-windres
+LD=ld.lld
