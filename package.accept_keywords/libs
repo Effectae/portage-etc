@@ -1,0 +1,4 @@
+dev-*/* ~amd64
+dev-*/* ~amd64
+*-devel/* ~amd64
+*-libs/* ~amd64

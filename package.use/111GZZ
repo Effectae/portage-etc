@@ -1,9 +1,7 @@
 */* wayland acl xattr caps udev unicode iconv readline vulkan fontconfig lcms threads dbus icu introspection
 
-net-misc/iputils -caps
-sys-apps/iproute2 -caps
-
 dev-libs/libxml2 -readline
 sys-apps/openrc -unicode
 
 sys-apps/smartmontools -caps
+

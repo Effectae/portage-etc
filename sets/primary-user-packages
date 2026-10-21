@@ -62,4 +62,21 @@ sys-kernel/scx
 
 sys-power/RyzenAdj
 
-www-apps/hugo
+sys-power/powertop
+
+app-mobilephone/scrcpy
+
+dev-debug/strace
+
+gui-wm/sway
+
+media-sound/playerctl
+
+sys-process/btop
+dev-util/rocm-smi
+
+sys-fs/fuse:0 # For AppImage
+
+dev-debug/gdb
+
+dev-scheme/gambit
