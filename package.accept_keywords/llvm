@@ -5,3 +5,10 @@ llvm-core/llvm-toolchain-symlinks
 llvm-core/lld-toolchain-symlinks
 
 llvm-core/llvmgold
+
+llvm-runtimes/*
+
+llvm-core/clang
+llvm-core/clang-*
+llvm-core/polly
+llvm-core/lldb

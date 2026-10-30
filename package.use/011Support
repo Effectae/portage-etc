@@ -12,7 +12,7 @@ net-libs/ngtcp2 ssl gnutls
 dev-libs/nettle gmp
 llvm-core/* native-symlinks
 sys-libs/glibc gd nscd
-llvm-core/lldb ncurses lzma
+llvm-core/lldb ncurses lzma tree-sitter
 llvm-runtimes/openmp ompt offload rocm hwloc
 llvm-core/clang-common default-compiler-rt default-libcxx default-lld llvm-libunwind
 llvm-runtimes/offload clang ompt
@@ -53,7 +53,7 @@ x11-libs/libdrm tools
 sys-auth/seatd server
 x11-libs/libxcb xkb
 
-media-libs/mesa llvm lm-sensors proprietary-codecs vaapi vulkan 
+media-libs/mesa llvm lm-sensors proprietary-codecs vaapi vulkan
 
 app-misc/fastfetch vulkan vaapi drm
 sys-libs/libcap pam
