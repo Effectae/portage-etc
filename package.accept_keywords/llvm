@@ -1,0 +1,7 @@
+llvm-core/llvm
+llvm-core/lld
+
+llvm-core/llvm-toolchain-symlinks
+llvm-core/lld-toolchain-symlinks
+
+llvm-core/llvmgold

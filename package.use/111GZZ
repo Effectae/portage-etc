@@ -5,3 +5,4 @@ sys-apps/openrc -unicode
 
 sys-apps/smartmontools -caps
 
+*/* clang llvm-libunwind

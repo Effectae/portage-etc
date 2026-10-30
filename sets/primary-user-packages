@@ -72,11 +72,25 @@ gui-wm/sway
 
 media-sound/playerctl
 
-sys-process/btop
 dev-util/rocm-smi
+sys-process/htop
 
 sys-fs/fuse:0 # For AppImage
 
 dev-debug/gdb
 
 dev-scheme/gambit
+
+dev-util/patchelf
+sys-fs/compsize
+
+media-gfx/inkscape
+
+media-libs/vulkan-layers
+dev-util/vulkan-tools
+sys-power/powerstat
+
+dev-embedded/openocd
+
+app-editors/emacs
+app-emulation/qemu

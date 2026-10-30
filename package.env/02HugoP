@@ -1,0 +1,11 @@
+sys-kernel/gentoo-kernel P2
+llvm-core/llvm P2
+dev-lang/rust P2
+www-client/firefox P2
+sys-devel/gcc P2
+llvm-core/clang P2
+dev-debug/gdb P2
+
+sys-kernel/scx P2
+
+dev-lang/go P2

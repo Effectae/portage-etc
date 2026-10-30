@@ -30,7 +30,7 @@ media-libs/freetype svg utils harfbuzz png
 x11-libs/cairo glib
 media-libs/harfbuzz glib truetype cairo
 dev-libs/libpcre2 pcre16 pcre32
-dev-vcs/git curl webdav 
+dev-vcs/git curl webdav doc gpg highlight perforce rust safe-directory
 sys-apps/coreutils gmp hostname openssl
 sys-apps/gawk mpfr
 sys-apps/kmod pkcs7 lzma
@@ -118,7 +118,7 @@ media-libs/libsdl2 alsa video gles2 pipewire sndio sound kms
 app-shells/fish doc
 sys-fs/fuse suid io-uring
 media-libs/libcamera drm tiff jpeg v4l
-media-gfx/graphviz aalib cairo svg webp
+media-gfx/graphviz aalib cairo svg webp doc postscript webp python
 media-libs/libcaca ncurses truetype
 sys-power/tlp
 
@@ -164,3 +164,27 @@ media-libs/libsdl3 alsa opengl ibus
 dev-cpp/simdutf atomic-base64
 
 dev-debug/gdb python sim source-highlight multitarget server
+
+app-text/poppler cairo cjk gpg harfbuzz jpeg jpeg2k tiff utils png nss cjk doc
+dev-libs/boost stacktrace
+dev-python/pillow tiff webp jpeg
+media-gfx/imagemagick cxx fftw heif hdri jbig jpeg jpeg2k jpegxl openmp opencl  pango png postscript raw svg tiff webp truetype xml
+media-gfx/graphicsmagick cxx heif jpeg jpeg2k jpegxl openmp png postscript tiff truetype webp zstd
+media-gfx/inkscape exif graphicsmagick imagemagick inkjar jpeg openmp postscript suorceview svg2
+
+sys-process/htop filecaps lm-sensors
+
+dev-libs/openssl ktls sctp tls-compression weak-ssl-ciphers
+
+
+dev-embedded/openocd capstone jlink usb
+
+app-editors/emacs zlib webp tiff svg ssl sqlite sound png jit jpeg gui harfbuzz imagemagick inotify gzip-el gpm gmp gif gfile cairo alsa gsettings toolkit-scroll-bars libxml2 gtk source tree-sitter dynamic-loading
+app-emacs/emacs-common gui gsettings
+
+app-emulation/qemu aio alsa bpf capstone curl filecaps fuse gnutls io-uring jpeg lzo ncurses opengl pam pipewire png python ssh vnc virtfs virg vhost sasl fdt seccomp
+sys-firmware/ipxe binary qemu
+sys-firmware/edk2-bin QEMU_SOFTMMU_TARGETS: x86_64 aarch64 risc64
+net-libs/libssh sftp server pcap
+app-emulation/qemu QEMU_SOFTMMU_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
+app-emulation/qemu QEMU_USER_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64

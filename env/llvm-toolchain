@@ -3,6 +3,7 @@ CXX=clang++
 
 LDFLAGS="-Wl,--as-needed"
 
+CPP=clang-cpp
 AR=llvm-ar
 ADDR2LINE=llvm-addr2line
 CXXFILT=llvm-cxxfilt
@@ -17,3 +18,6 @@ STRINGS=llvm-strings
 STRIP=llvm-strip
 WINDRES=llvm-windres
 LD=ld.lld
+
+LLVM_USE_LIBCXX=ON
+CXXSTDLIB=c++

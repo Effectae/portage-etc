@@ -1,0 +1,12 @@
+# created by eselect-repo
+
+[gentoo]
+location = /var/db/repos/gentoo
+sync-type = git
+sync-uri = https://mirrors.tuna.tsinghua.edu.cn/git/gentoo-portage.git
+auto-sync = yes
+
+[local]
+priority=1000
+location = /var/db/repos/local
+auto-sync = yes

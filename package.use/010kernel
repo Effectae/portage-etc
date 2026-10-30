@@ -1,3 +1,3 @@
-sys-kernel/linux-firmware dist-kernel deduplicate initramfs redistributable compress-xz
+sys-kernel/linux-firmware dist-kernel initramfs redistributable compress-xz
 sys-kernel/installkernel grub dracut
-sys-kernel/gentoo-kernel strip modules-compress debug
+sys-kernel/gentoo-kernel strip modules-compress debug initramfs

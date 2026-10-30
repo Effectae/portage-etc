@@ -1,0 +1,3 @@
+# Setup a new portage_tmp located on /var/tmp/portage2 mounting on ssd no memory for huge package jobs
+
+PORTAGE_TMPDIR=/var/tmp/portage2
