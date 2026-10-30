@@ -1,0 +1,12 @@
+diff --git a/include/isl/cpp.h b/include/isl/cpp.h
+index e32e526..f20039b 100644
+--- a/include/isl/o_cpp.h
++++ b/include/isl/cpp.h
+@@ -11,6 +11,7 @@
+ #include <isl/ctx.h>
+ #include <isl/options.h>
+ 
++#include <exception>
+ #include <functional>
+ #include <memory>
+ #include <ostream>

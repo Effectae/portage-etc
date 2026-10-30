@@ -1,3 +1,5 @@
+sys-auth/pambase sha512
+
 dev-cpp/eigen openmp
 app-arch/libarchive bzip2 lz4 lzma lzo zstd e2fsprogs
 app-eselect/eselect-repository git
@@ -34,7 +36,7 @@ dev-vcs/git curl webdav doc gpg highlight perforce rust
 sys-apps/coreutils gmp hostname openssl
 sys-apps/gawk mpfr
 sys-apps/kmod pkcs7 lzma
-sys-apps/shadow pam skey
+sys-apps/shadow pam
 net-misc/connman bluetooth iwd nftables ethernet wifi
 net-wireless/iwd client wired
 sys-apps/util-linux logger magic pam suid hardlink cramfs 
