@@ -1,8 +1,6 @@
 CC=clang
 CXX=clang++
 
-LDFLAGS="-Wl,--as-needed"
-
 CPP=clang-cpp
 AR=llvm-ar
 ADDR2LINE=llvm-addr2line
