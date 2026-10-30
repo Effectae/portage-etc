@@ -30,7 +30,7 @@ media-libs/freetype svg utils harfbuzz png
 x11-libs/cairo glib
 media-libs/harfbuzz glib truetype cairo
 dev-libs/libpcre2 pcre16 pcre32
-dev-vcs/git curl webdav doc gpg highlight perforce rust safe-directory
+dev-vcs/git curl webdav doc gpg highlight perforce rust
 sys-apps/coreutils gmp hostname openssl
 sys-apps/gawk mpfr
 sys-apps/kmod pkcs7 lzma
