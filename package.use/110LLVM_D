@@ -1,0 +1,3 @@
+media-libs/mesa LLVM_SLOT: 22
+app-text/doxygen LLVM_SLOT: 22
+
