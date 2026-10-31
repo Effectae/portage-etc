@@ -1,6 +1,6 @@
 diff --git a/include/libcamera/internal/process.h b/include/libcamera/internal/process.h
 index 27d4b92..3888f50 100644
---- a/include/libcamera/internal/process_o.h
+--- a/include/libcamera/internal/process.h
 +++ b/include/libcamera/internal/process.h
 @@ -9,6 +9,8 @@
  
