@@ -1,0 +1,24 @@
+diff --git a/src/io/stream/gzipstream.cpp b/src/io/stream/gzipstream.cpp
+index d1aa760..051dfa1 100644
+--- a/src/io/stream/gzipstream.cpp
++++ b/src/io/stream/gzipstream.cpp
+@@ -20,6 +20,7 @@
+ #include <cstdio>
+ #include <cstdlib>
+ #include <cstring>
++#include <new>
+ #include <string>
+ 
+ namespace Inkscape
+diff --git a/src/util/longest-common-suffix.h b/src/util/longest-common-suffix.h
+index 1f7b228..ca8db76 100644
+--- a/src/util/longest-common-suffix.h
++++ b/src/util/longest-common-suffix.h
+@@ -13,6 +13,7 @@
+ #ifndef SEEN_INKSCAPE_ALGORITHMS_NEAREST_COMMON_ANCESTOR_H
+ #define SEEN_INKSCAPE_ALGORITHMS_NEAREST_COMMON_ANCESTOR_H
+ 
++#include <vector>
+ #include <iterator>
+ #include <functional>
+ 

@@ -190,3 +190,5 @@ sys-firmware/edk2-bin QEMU_SOFTMMU_TARGETS: x86_64 aarch64 risc64
 net-libs/libssh sftp server pcap
 app-emulation/qemu QEMU_SOFTMMU_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
 app-emulation/qemu QEMU_USER_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
+
+app-arch/7zip symlink

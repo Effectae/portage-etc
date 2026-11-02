@@ -1,0 +1,24 @@
+diff --git a/gdb/machoread.c b/gdb/machoread.c
+index d273ec2..10ad8c1 100644
+--- a/gdb/machoread.c
++++ b/gdb/machoread.c
+@@ -30,6 +30,7 @@
+ #include "complaints.h"
+ #include "gdb_bfd.h"
+ #include <string>
++#include <exception>
+ #include <algorithm>
+ #include "dwarf2/public.h"
+ 
+diff --git a/gdbsupport/enum-flags.h b/gdbsupport/enum-flags.h
+index 6dc602b..e3d5541 100644
+--- a/gdbsupport/enum-flags.h
++++ b/gdbsupport/enum-flags.h
+@@ -19,6 +19,7 @@
+ #define GDBSUPPORT_ENUM_FLAGS_H
+ 
+ #include "traits.h"
++#include <exception>
+ 
+ /* Type-safe wrapper for enum flags.  enum flags are enums where the
+    values are bits that are meant to be ORed together.

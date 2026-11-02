@@ -18,5 +18,7 @@ STRIP="/usr/lib/llvm/${LLVM_VERSION}/bin/llvm-strip"
 WINDRES="/usr/lib/llvm/${LLVM_VERSION}/bin/llvm-windres"
 LD="/usr/lib/llvm/${LLVM_VERSION}/bin/ld.lld"
 
+LLVM_CONFIG="/usr/lib/llvm/${LLVM_VERSION}/bin/llvm-config"
+
 LLVM_USE_LIBCXX=ON
 CXXSTDLIB=c++

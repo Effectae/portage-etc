@@ -94,3 +94,5 @@ dev-embedded/openocd
 
 app-editors/emacs
 app-emulation/qemu
+
+app-arch/7zip
