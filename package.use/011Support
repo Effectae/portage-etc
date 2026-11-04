@@ -157,10 +157,6 @@ dev-lang/rust clippy llvm-libunwind lto rust-analyzer doc rust-src rustfmt syste
 
 gui-wm/sway X drm filecaps libinput session swaybar swaynag tray x11-backend
 
-media-libs/mesa X
-media-libs/libglvnd X
-media-libs/libepoxy X
-
 media-libs/libsdl3 alsa opengl ibus
 
 dev-cpp/simdutf atomic-base64
@@ -184,7 +180,7 @@ dev-embedded/openocd capstone jlink usb
 app-editors/emacs zlib webp tiff svg ssl sqlite sound png jit jpeg gui harfbuzz imagemagick inotify gzip-el gpm gmp gif gfile cairo alsa gsettings toolkit-scroll-bars libxml2 gtk source tree-sitter dynamic-loading
 app-emacs/emacs-common gui gsettings
 
-app-emulation/qemu aio alsa bpf capstone curl filecaps fuse gnutls io-uring jpeg lzo ncurses opengl pam pipewire png python ssh vnc virtfs virg vhost sasl fdt seccomp
+app-emulation/qemu aio alsa bpf capstone curl filecaps fuse gnutls io-uring jpeg lzo ncurses pam pipewire png python ssh vnc virtfs virg vhost sasl fdt seccomp
 sys-firmware/ipxe binary qemu
 sys-firmware/edk2-bin QEMU_SOFTMMU_TARGETS: x86_64 aarch64 risc64
 net-libs/libssh sftp server pcap
