@@ -157,6 +157,11 @@ dev-lang/rust clippy llvm-libunwind lto rust-analyzer doc rust-src rustfmt syste
 
 gui-wm/sway X drm filecaps libinput session swaybar swaynag tray x11-backend
 
+# For xwayland
+media-libs/libepoxy X
+media-libs/libglvnd X
+media-libs/mesa X
+
 media-libs/libsdl3 alsa opengl ibus
 
 dev-cpp/simdutf atomic-base64
