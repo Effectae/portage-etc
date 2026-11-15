@@ -193,3 +193,5 @@ app-emulation/qemu QEMU_SOFTMMU_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
 app-emulation/qemu QEMU_USER_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
 
 app-arch/7zip symlink
+
+=dev-lang/zig-0.17.1 llvm doc

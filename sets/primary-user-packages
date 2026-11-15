@@ -88,6 +88,7 @@ media-gfx/inkscape
 
 media-libs/vulkan-layers
 dev-util/vulkan-tools
+
 sys-power/powerstat
 
 dev-embedded/openocd
@@ -97,3 +98,6 @@ app-emulation/qemu
 
 app-arch/7zip
 
+sys-fs/inotify-tools
+
+=dev-lang/zig-0.17.1
