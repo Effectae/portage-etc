@@ -69,8 +69,6 @@ sys-apps/pciutils kmod dns
 dev-libs/glib utils
 virtual/openssh ssl
 
->=dev-lang/rust-bin-1.97.1 clippy doc rust-analyzer rust-src rustfmt
-
 app-misc/tmux sixel
 
 app-portage/portage-utils openmp
@@ -153,7 +151,7 @@ sys-fs/e2fsprogs tools archive fuse
 
 net-misc/chrony pps rtc nts phc cmdmon
 
-dev-lang/rust clippy llvm-libunwind lto rust-analyzer doc rust-src rustfmt system-llvm RUST_SYSROOTS: BPF wasm LLVM_TARGETS: AArch64 BPF ARM AMDGPU RISCV WebAssembly
+dev-lang/rust clippy llvm-libunwind lto rust-analyzer doc rust-src rustfmt system-llvm RUST_SYSROOTS: BPF LLVM_TARGETS: AArch64 BPF ARM AMDGPU RISCV
 
 gui-wm/sway X drm filecaps libinput session swaybar swaynag tray x11-backend
 
@@ -195,3 +193,5 @@ app-emulation/qemu QEMU_USER_TARGETS: aarch64 arm i386 riscv32 riscv64 x86_64
 app-arch/7zip symlink
 
 =dev-lang/zig-0.17.1 llvm doc
+llvm-core/llvm zstd
+llvm-core/lld zstd

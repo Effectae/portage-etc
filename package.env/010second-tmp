@@ -9,3 +9,4 @@ dev-debug/gdb P2
 sys-kernel/scx P2
 
 dev-lang/go P2
+dev-lang/zig P2
