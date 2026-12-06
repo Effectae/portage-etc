@@ -10,7 +10,8 @@ sys-auth/pam_xdg
 =gui-libs/wlroots-0.20.2
 
 media-fonts/nerd-fonts
-gui-apps/foot
+# move gui-apps/foot gui-terms/foot
+gui-terms/foot
 
 media-fonts/noto
 media-fonts/noto-cjk
@@ -101,3 +102,5 @@ app-arch/7zip
 sys-fs/inotify-tools
 
 =dev-lang/zig-0.17.1
+
+sys-apps/bubblewrap

@@ -1,1 +1,2 @@
-gui-apps/foot ~amd64
+# move gui-apps/foot gui-terms/foot
+gui-terms/foot ~amd64
