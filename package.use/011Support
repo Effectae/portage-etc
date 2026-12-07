@@ -38,7 +38,7 @@ sys-apps/gawk mpfr
 sys-apps/kmod pkcs7 lzma
 sys-apps/shadow pam
 net-misc/connman bluetooth iwd nftables ethernet wifi
-net-wireless/iwd client wired monitor standalone
+net-wireless/iwd client wired monitor
 sys-apps/util-linux logger magic pam suid hardlink cramfs kill ncurses
 sys-fs/btrfs-progs man zstd
 sys-libs/ncurses cxx profile

@@ -1,0 +1,27 @@
+--- a/configure.ac
++++ b/configure.ac
+@@ -71,0 +72,11 @@ fi
++TIRPC_1_3_7_SYMBOLS=
++if test "x$enable_authdes" = xyes; then
++    TIRPC_1_3_7_SYMBOLS="$TIRPC_1_3_7_SYMBOLS
++	authdes_getucred;"
++fi
++if test "x$enable_gss" = xyes; then
++    TIRPC_1_3_7_SYMBOLS="$TIRPC_1_3_7_SYMBOLS
++	rpc_gss_getcred;"
++fi
++AC_SUBST([TIRPC_1_3_7_SYMBOLS])
++
+--- a/src/bindresvport.c
++++ b/src/bindresvport.c
+@@ -60,3 +60 @@ int
+-bindresvport(sd, sin)
+-        int sd;
+-        struct sockaddr_in *sin;
++bindresvport(int sd, struct sockaddr_in *sin)
+--- a/src/libtirpc.map.in
++++ b/src/libtirpc.map.in
+@@ -299,2 +299 @@ TIRPC_1.3.7 {
+-    authdes_getucred;
+-    rpc_gss_getcred;
++    @TIRPC_1_3_7_SYMBOLS@
