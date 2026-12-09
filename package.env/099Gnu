@@ -1,5 +1,4 @@
-# Non-upstream build-with-pgo option
-# Gentoo default using gcc for build-with-pgo
+# PGO
 
 app-shells/bash Gnu
 sys-devel/binutils Gnu
