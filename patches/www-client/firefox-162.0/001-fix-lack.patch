@@ -1,4 +1,0 @@
---- a/widget/gtk/Buffersurface.cpp
-+++ b/widget/gtk/BufferSurface.cpp
-@@ -16,0 +17 @@
-+#include "WidgetUtilsGtk.h"
