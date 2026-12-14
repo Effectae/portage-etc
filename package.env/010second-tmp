@@ -10,3 +10,5 @@ sys-kernel/scx P2
 
 dev-lang/go P2
 dev-lang/zig P2
+
+dev-dotnet/dotnet-sdk P2

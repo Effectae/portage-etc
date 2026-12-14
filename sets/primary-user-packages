@@ -104,3 +104,5 @@ sys-fs/inotify-tools
 =dev-lang/zig-0.17.1
 
 sys-apps/bubblewrap
+
+dev-dotnet/dotnet-sdk

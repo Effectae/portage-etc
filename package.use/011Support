@@ -195,3 +195,5 @@ app-arch/7zip symlink
 =dev-lang/zig-0.17.1 llvm doc
 llvm-core/llvm zstd
 llvm-core/lld zstd
+
+dev-libs/libverto libevent
