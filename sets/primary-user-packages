@@ -106,3 +106,4 @@ sys-fs/inotify-tools
 sys-apps/bubblewrap
 
 dev-dotnet/dotnet-sdk
+dev-libs/openssl-compat # dependent implicitly by dotnet-sdk
