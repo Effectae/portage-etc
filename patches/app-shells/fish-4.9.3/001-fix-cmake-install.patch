@@ -1,0 +1,11 @@
+--- a/cmake/Install.cmake	2026-09-09 02:53:36.000000000 +0800
++++ b/cmake/Install.cmake	2026-12-17 12:37:59.586489914 +0800
+@@ -71,7 +71,7 @@
+         else()
+             set(abs_dir "\$ENV{DESTDIR}${dir}")
+         endif()
+-        install(SCRIPT CODE "
++        install(CODE "
+             EXECUTE_PROCESS(COMMAND mkdir -p ${abs_dir} OUTPUT_QUIET ERROR_QUIET)
+             execute_process(COMMAND chmod 755 ${abs_dir} OUTPUT_QUIET ERROR_QUIET)
+         ")
