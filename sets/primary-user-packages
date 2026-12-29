@@ -107,3 +107,6 @@ sys-apps/bubblewrap
 
 dev-dotnet/dotnet-sdk
 dev-libs/openssl-compat # dependent implicitly by dotnet-sdk
+
+net-dns/bind
+dev-util/perf

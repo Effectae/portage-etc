@@ -1,0 +1,16 @@
+# Remove files that shall not be installed from this list.
+amdgpu/vcn_4_0_2.bin.xz
+amdgpu/sdma_6_0_1.bin.xz
+amdgpu/psp_13_0_4_toc.bin.xz
+amdgpu/psp_13_0_4_ta.bin.xz
+amdgpu/dcn_3_1_4_dmcub.bin.xz
+amdgpu/gc_11_0_1_rlc.bin.xz
+amdgpu/gc_11_0_1_pfp.bin.xz
+amdgpu/gc_11_0_1_mes_2.bin.xz
+amdgpu/gc_11_0_1_mes1.bin.xz
+amdgpu/gc_11_0_1_mec.bin.xz
+amdgpu/gc_11_0_1_me.bin.xz
+amdgpu/gc_11_0_1_imu.bin.xz
+mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin.xz
+mediatek/WIFI_RAM_CODE_MT7922_1.bin.xz
+mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin.xz
