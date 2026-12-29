@@ -2,3 +2,4 @@
 
 sys-devel/binutils Gnu
 sys-devel/gcc Gnu
+sys-debug/gdb Gnu
