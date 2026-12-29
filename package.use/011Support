@@ -197,3 +197,4 @@ llvm-core/llvm zstd
 llvm-core/lld zstd
 
 dev-libs/libverto libevent
+media-libs/fontconfig truetype
