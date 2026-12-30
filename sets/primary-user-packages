@@ -110,3 +110,6 @@ dev-libs/openssl-compat # dependent implicitly by dotnet-sdk
 
 net-dns/bind
 dev-util/perf
+
+net-firewall/nftables
+net-vpn/tailscale
